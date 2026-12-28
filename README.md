@@ -1,2 +1,2 @@
 # Real-Time-Image-Classification
-It Uses CNN fpr Real-Time Image Classification 
+It uses CNN for Real-Time Image Classification 
